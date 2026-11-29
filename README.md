@@ -13,13 +13,13 @@ I design and build digital products that make complex workflows feel simple. Wit
 
 ## Selected projects
 
-- **Winsy** — A work management and career evidence product that helps professionals organise tasks, document results, and turn achievements into proof of impact.  
+- **Winsy:** A work management and career evidence product that helps professionals organise tasks, document results, and turn achievements into proof of impact.  
   *Product design · React · TypeScript · Supabase · PostgreSQL · PWA*
 
-- **PX Field** — A workflow and quoting platform for tiling and flooring businesses, from measurements and specifications to labour estimates.  
+- **PX Field:** A workflow and quoting platform for tiling and flooring businesses, from measurements and specifications to labour estimates.  
   *Product strategy · UX/UI · React · TypeScript · TanStack · Tailwind CSS*
 
-- **Strato** — A project cost management system with expense tracking, dashboards, and reporting.  
+- **Strato:** A project cost management system with expense tracking, dashboards, and reporting.  
   *UX/UI · React · TypeScript · Supabase*
 
 ## Skills & tools
