@@ -37,10 +37,10 @@ A construction cost management prototype for tracking project expenses and monit
 
 *React · TypeScript · Tailwind CSS · Supabase*
 
-### TilingJobs
-A web-based project management application built to standardise tiling jobs, coordinate operational workflows and generate PDF documentation. Developed for a 14-person workforce supporting 25+ jobs per month.
+### Wallia
+A personal finance application for managing transactions and understanding financial activity through an interactive dashboard.
 
-*React · TypeScript · Supabase · PDF Generation*
+*React · TypeScript · PostgreSQL · Supabase*
 
 ### Nexsyn Pay
 A B2B client onboarding application. Developed React front-end functionality, form logic, Zod validation and REST API integrations to support onboarding for 100+ clients.
@@ -71,7 +71,7 @@ Portuguese (Native) · English (Fluent) · Spanish (Advanced) · Italian (Basic)
 
 ## Connect
 
-[Portfolio](https://www.behance.net/lalicamargo) · [LinkedIn](https://www.linkedin.com/in/lisa-camargo) · [Website](https://larissacamargo.com)
+[Portfolio](https://www.behance.net/lalicamargo) · [LinkedIn](https://www.linkedin.com/in/lisa-camargo)
 
 ---
 
